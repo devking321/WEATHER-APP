@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", (e) => {
             console.log(latitude, longitude)
             console.log(position.coords.accuracy)
 
-            if (position.coords.accuracy > 400000) {
+            if (position.coords.accuracy > 4000) {
 
 
                 alert("low accuracy try again")
