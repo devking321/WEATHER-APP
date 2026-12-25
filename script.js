@@ -107,7 +107,7 @@ air
 
 
         }, (error) => {
-            alert("location acces denied")
+            alert("Turn on Location Service")
             console.log(error)
         })
 
